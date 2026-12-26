@@ -1,14 +1,55 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Adam Jasnowski</title>
-    <!-- Sends visitors to the CV until the main website exists -->
-    <meta http-equiv="refresh" content="0; url=/cv/" />
-    <link rel="canonical" href="https://jasnowski.org/cv/" />
-  </head>
-  <body>
-    <p><a href="/cv/">Go to my CV</a></p>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Jasnowski</title>
+<meta name="description" content="Websites, 3D and other things by Adam Jasnowski.">
+<link rel="canonical" href="https://jasnowski.org/">
+<meta name="theme-color" content="#f4f1f7">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jasnowski.org/">
+<meta property="og:title" content="Adam makes">
+<meta property="og:description" content="Websites, 3D and other things by Adam Jasnowski.">
+<meta property="og:image" content="https://jasnowski.org/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/mansalva-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1 aria-label="Adam makes"><span>Adam</span><img src="/img/logo.webp" width="256" height="256" alt=""><span>makes</span></h1>
+  <p>Websites, 3D and other things by Adam Jasnowski</p>
+</header>
+
+<main>
+  <!--
+    To add a site, copy one <a class="tile"> block and change four things:
+    the link, the pictures (640 and 1100 pixels wide, in /img), the name and the line of text.
+  -->
+  <a class="tile" href="/cv/">
+    <img src="/img/about-1100.webp" srcset="/img/about-640.webp 640w, /img/about-1100.webp 1100w" sizes="(min-width: 760px) 530px, 100vw" width="1100" height="619" alt="">
+    <h2>About Adam</h2>
+    <p>My résumé, in 3D</p>
+  </a>
+
+  <a class="tile" href="/schloss-stein/">
+    <img src="/img/schloss-1100.webp" srcset="/img/schloss-640.webp 640w, /img/schloss-1100.webp 1100w" sizes="(min-width: 760px) 530px, 100vw" width="1100" height="955" alt="">
+    <h2>Schloss Stein</h2>
+    <p>School website proposal with a 3D tour</p>
+  </a>
+</main>
+
+<footer>
+  <nav aria-label="Find me online">
+    <a href="https://github.com/speedek32pl">GitHub</a>
+    <a href="https://www.linkedin.com/in/adam-jasnowski-994140334/">LinkedIn</a>
+  </nav>
+  <p>Schloss Stein photo: <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schloss_Stein_an_der_Traun_(view_from_the_southwest).jpg">Carsten Steger</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped and darkened</p>
+</footer>
+</body>
 </html>
